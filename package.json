@@ -1,0 +1,23 @@
+{
+  "name": "cleanzr",
+  "version": "1.0.2",
+  "description": "Removes null, undefined, empty strings, or NaN values from an object recursively.",
+  "main": "dist/cleanzr.js",
+  "types": "dist/cleanzr.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "clean",
+    "sanitize",
+    "null",
+    "undefined",
+    "object",
+    "typescript"
+  ],
+  "author": "Vinod Selvin",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
